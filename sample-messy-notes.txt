@@ -1,0 +1,27 @@
+meeting notes feb 5 2026
+
+attendees: john, sarah, mike (late), lisa joined via zoom
+
+* discussed Q1 roadmap
+- sarah wants to prioritize mobile app
+  * mike disagrees, thinks we should focus on API first
+— lisa mentioned customer feedback about slow load times
+
+action items
+john - fix the loading issue by friday
+  sarah - draft mobile requirements doc
+mike: schedule API planning session
+
+DECISIONS:
+we're going with sarahs approach but mike will do a quick API spike first to see level of effort
+
+next meeting: feb 12 same time
+
+other notes
+- birthday cake for tom next week (tuesday)
+* dont forget to submit expense reports!!!
+- Q1 budget review pushed to march
+
+
+random thoughts from john:
+maybe we should consider hiring another frontend dev?? the mobile work is gonna be a lot. talk to lisa about headcount.
